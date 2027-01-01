@@ -1,0 +1,23 @@
+{
+  "brief": "Design a court reservation page",
+  "userReferences": [
+    "https://example.org/courts"
+  ],
+  "references": [
+    {
+      "url": "https://example.org/courts",
+      "access": "unavailable",
+      "reason": "Offline unit test"
+    }
+  ],
+  "directions": [],
+  "chosenDirection": "",
+  "choiceRationale": "",
+  "comparisons": [],
+  "feedback": [],
+  "userJourneyEvidence": "",
+  "decision": "iterate",
+  "unresolved": [
+    "Check the reservation flow on a phone."
+  ]
+}

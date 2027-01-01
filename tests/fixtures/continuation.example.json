@@ -1,0 +1,26 @@
+{
+  "followUp": "make it better",
+  "project": {
+    "sourceRevision": "actual git revision or captured working tree",
+    "primaryJourney": "A visitor finds a suitable product and opens its details",
+    "accepted": [
+      "Existing brand palette",
+      "Keyboard-accessible navigation"
+    ],
+    "references": [],
+    "feedback": [
+      {
+        "rejection": "Product categories hard to identify",
+        "status": "open",
+        "evidence": "Before-render screenshot"
+      }
+    ],
+    "observedIssues": [
+      {
+        "issue": "Menu labels are unclear",
+        "evidence": "Browser inspection"
+      }
+    ],
+    "designContract": "Keep a visible product index and keyboard navigation."
+  }
+}

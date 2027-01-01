@@ -1,0 +1,12 @@
+{
+  "purpose": "Coordinate live court bookings and queue daily schedule exports",
+  "existingStack": "new",
+  "sharedData": true,
+  "seo": false,
+  "realtime": true,
+  "richInteraction": true,
+  "backgroundJobs": true,
+  "dataSensitivity": "Club reservation records",
+  "peakRequestsPerSecond": "unknown",
+  "monthlyBudget": "unknown"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rendrel Considered"
+  short_description: "Distinctive UI design, motion and evidence-led QA."
+  default_prompt: "Use Rendrel Considered to design or refine this product and verify the result in a real browser."

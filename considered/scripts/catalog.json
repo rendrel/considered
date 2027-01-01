@@ -1,0 +1,234 @@
+[
+  {
+    "name": "frontend-design",
+    "repo": "anthropics/skills",
+    "path": "skills/frontend-design",
+    "role": "direction",
+    "profile": "optional",
+    "commit": "719bc4d770751e89b8937629f83a2f87bcdef070"
+  },
+  {
+    "name": "impeccable",
+    "repo": "pbakaus/impeccable",
+    "path": "plugin/skills/impeccable",
+    "role": "critique",
+    "profile": "core",
+    "commit": "e61499416c2ba80859b505233b423997b538ab8e"
+  },
+  {
+    "name": "design-taste-frontend",
+    "repo": "Leonxlnx/taste-skill",
+    "path": "skills/taste-skill",
+    "role": "reference-led direction",
+    "profile": "web",
+    "commit": "033b4aa63209158a6a8dd90c8a20bc2e782efbca"
+  },
+  {
+    "name": "emil-design-eng",
+    "repo": "emilkowalski/skills",
+    "path": "skills/emil-design-eng",
+    "role": "motion",
+    "profile": "motion",
+    "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
+  },
+  {
+    "name": "pick-ui-library",
+    "repo": "emilkowalski/skills",
+    "path": "skills/pick-ui-library",
+    "role": "primitives",
+    "profile": "product",
+    "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
+  },
+  {
+    "name": "break-ui",
+    "repo": "emilkowalski/skills",
+    "path": "skills/break-ui",
+    "role": "edge-case testing",
+    "profile": "product",
+    "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
+  },
+  {
+    "name": "ui-ux-pro-max",
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "path": ".claude/skills/ui-ux-pro-max",
+    "role": "UI option research",
+    "profile": "optional",
+    "commit": "c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6"
+  },
+  {
+    "name": "better-ui",
+    "repo": "jakubkrehel/skills",
+    "path": "skills/better-ui",
+    "role": "surface polish",
+    "profile": "optional",
+    "commit": "46f3c57bdbdf8667df2722cd2ae8a2ea6fde9df6"
+  },
+  {
+    "name": "interface-design",
+    "repo": "Dammyjay93/interface-design",
+    "path": ".claude/skills/interface-design",
+    "role": "design memory",
+    "profile": "optional",
+    "commit": "2f9be3206855bcb2d1d0af262c8bae25cba6658d"
+  },
+  {
+    "name": "gsap-core",
+    "repo": "greensock/gsap-skills",
+    "path": "skills/gsap-core",
+    "role": "motion timeline",
+    "profile": "motion",
+    "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760"
+  },
+  {
+    "name": "gsap-scrolltrigger",
+    "repo": "greensock/gsap-skills",
+    "path": "skills/gsap-scrolltrigger",
+    "role": "scroll motion",
+    "profile": "motion",
+    "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760"
+  },
+  {
+    "name": "threejs",
+    "repo": "MengTo/Skills",
+    "path": "agent-skills/web-design/threejs",
+    "role": "3D scene",
+    "profile": "immersive",
+    "commit": "e822e1e038c94172ed35ecf986c81249795bb7a8"
+  },
+  {
+    "name": "build-threejs-scroll-worlds",
+    "repo": "MengTo/Skills",
+    "path": "agent-skills/web-design/build-threejs-scroll-worlds",
+    "role": "3D narrative",
+    "profile": "immersive",
+    "commit": "e822e1e038c94172ed35ecf986c81249795bb7a8"
+  },
+  {
+    "name": "algorithmic-art",
+    "repo": "anthropics/skills",
+    "path": "skills/algorithmic-art",
+    "role": "generative art",
+    "profile": "immersive",
+    "commit": "719bc4d770751e89b8937629f83a2f87bcdef070"
+  },
+  {
+    "name": "brand-guidelines",
+    "repo": "anthropics/skills",
+    "path": "skills/brand-guidelines",
+    "role": "brand memory",
+    "profile": "brand",
+    "commit": "719bc4d770751e89b8937629f83a2f87bcdef070"
+  },
+  {
+    "name": "canvas-design",
+    "repo": "anthropics/skills",
+    "path": "skills/canvas-design",
+    "role": "visual composition",
+    "profile": "optional",
+    "commit": "719bc4d770751e89b8937629f83a2f87bcdef070"
+  },
+  {
+    "name": "theme-factory",
+    "repo": "anthropics/skills",
+    "path": "skills/theme-factory",
+    "role": "theme options",
+    "profile": "optional",
+    "commit": "719bc4d770751e89b8937629f83a2f87bcdef070"
+  },
+  {
+    "name": "skill-creator",
+    "repo": "anthropics/skills",
+    "path": "skills/skill-creator",
+    "role": "capture reusable project brand",
+    "profile": "optional",
+    "commit": "719bc4d770751e89b8937629f83a2f87bcdef070"
+  },
+  {
+    "name": "web-design-guidelines",
+    "repo": "vercel-labs/agent-skills",
+    "path": "skills/web-design-guidelines",
+    "role": "accessibility review",
+    "profile": "core",
+    "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97"
+  },
+  {
+    "name": "brandkit",
+    "repo": "Leonxlnx/imagegen-skills",
+    "path": "skills/brandkit",
+    "role": "image-led brand kit",
+    "profile": "optional",
+    "commit": "beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e"
+  },
+  {
+    "name": "imagegen-frontend-web",
+    "repo": "Leonxlnx/imagegen-skills",
+    "path": "skills/imagegen-frontend-web",
+    "role": "optional composition reference",
+    "profile": "optional",
+    "commit": "beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e"
+  },
+  {
+    "name": "brand-identity",
+    "repo": "rampstackco/claude-skills",
+    "path": "skills/brand-identity",
+    "role": "brand strategy",
+    "profile": "optional",
+    "commit": "9d281db6e7a5c4a0084ba89c91633a07f5f7e42b"
+  },
+  {
+    "name": "grill-with-docs",
+    "repo": "mattpocock/skills",
+    "path": "skills/engineering/grill-with-docs",
+    "role": "clarify system constraints",
+    "profile": "architecture",
+    "commit": "558baad362af1352fb24c7998d758ba15ed8d581"
+  },
+  {
+    "name": "codebase-design",
+    "repo": "mattpocock/skills",
+    "path": "skills/engineering/codebase-design",
+    "role": "module and API architecture",
+    "profile": "architecture",
+    "commit": "558baad362af1352fb24c7998d758ba15ed8d581"
+  },
+  {
+    "name": "improve-codebase-architecture",
+    "repo": "mattpocock/skills",
+    "path": "skills/engineering/improve-codebase-architecture",
+    "role": "audit existing modules",
+    "profile": "architecture",
+    "commit": "558baad362af1352fb24c7998d758ba15ed8d581"
+  },
+  {
+    "name": "tdd",
+    "repo": "mattpocock/skills",
+    "path": "skills/engineering/tdd",
+    "role": "behavior verification",
+    "profile": "architecture",
+    "commit": "558baad362af1352fb24c7998d758ba15ed8d581"
+  },
+  {
+    "name": "vercel-react-best-practices",
+    "repo": "vercel-labs/agent-skills",
+    "path": "skills/react-best-practices",
+    "role": "React performance when selected",
+    "profile": "architecture",
+    "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97"
+  },
+  {
+    "name": "hallmark",
+    "repo": "Nutlope/hallmark",
+    "path": "skills/hallmark",
+    "role": "distinctive new website art direction and anti-slop floor",
+    "profile": "web",
+    "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92"
+  },
+  {
+    "name": "ui-styling",
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "path": ".claude/skills/ui-styling",
+    "role": "consistent responsive UI components and semantic styling",
+    "profile": "product",
+    "commit": "c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6"
+  }
+]

@@ -11,33 +11,50 @@ Considered helps a coding agent turn a rough brief into a working website. It gu
 
 ## Install
 
-Use Git and Node.js 22 or newer. In your project's terminal on macOS or Linux, preview the files Considered will add.
+Use Git and Node.js 22 or newer. Open your project and choose the target for your agent.
+
+| Agent | Target | Project folder |
+| --- | --- | --- |
+| Codex | `codex` | `.agents/skills/considered` |
+| Claude Code | `claude` | `.claude/skills/considered` |
+| Antigravity | `antigravity` | `.agent/skills/considered` |
+| Gemini CLI | `gemini` | `.gemini/skills/considered` |
+| Cursor | `cursor` | `.cursor/skills/considered` |
+
+**Ask your agent** to do the setup. Replace `codex` with your target above.
+
+> Install the core Considered skill in this project from https://github.com/rendrel/considered. Check Git and Node.js 22+, review the checkout and tell me its commit. From my project, run node "$kit/cli.mjs" install --target codex --dir "$PWD" with kit set to that checkout. Show the planned files. Wait for my approval before repeating with --apply. Preserve existing files and skip optional specialists.
+
+**Or use the terminal** in your project on macOS or Linux. Change the first line to match your target. This checks out the reviewed 0.5.0-beta runtime and previews the files without installing them.
 
 ```sh
+target=codex
+revision=1181eebd963bde3951fd3600484c67bc668deae5
 kit="$(mktemp -d)" &&
-git clone --depth 1 https://github.com/rendrel/considered.git "$kit" &&
-node "$kit/cli.mjs" install --target codex --dir "$PWD"
+git -C "$kit" init -q &&
+git -C "$kit" fetch --depth=1 https://github.com/rendrel/considered.git "$revision" &&
+git -C "$kit" checkout --detach FETCH_HEAD &&
+test "$(git -C "$kit" rev-parse HEAD)" = "$revision" &&
+node "$kit/cli.mjs" install --target "$target" --dir "$PWD"
 ```
 
-Check the operations in the preview. In the same shell, apply them.
+Review the checkout and the planned destination. In the same shell, apply the installation.
 
 ```sh
-node "$kit/cli.mjs" install --target codex --dir "$PWD" --apply
+test -n "$kit" && test -n "$target" &&
+test "$(git -C "$kit" rev-parse HEAD)" = "$revision" &&
+node "$kit/cli.mjs" install --target "$target" --dir "$PWD" --apply
 ```
 
-Or paste this into your coding agent with your project open.
-
-> Install only the core Considered skill from https://github.com/rendrel/considered in this project. Review the source and run the CLI install preview for Codex. Show me the planned changes before applying them. Preserve existing files and skip optional specialists. Then use Considered to clarify my brief.
-
-For Codex the destination is `.agents/skills/considered`. Other targets are `claude`, `antigravity`, `gemini` and `cursor`. Restart the agent if necessary or point it at the installed `SKILL.md`. Keep the checkout or record its commit with `git -C "$kit" rev-parse HEAD` for removal.
+Only Considered is installed by default. All five CLI destinations were tested in disposable projects on macOS. Automatic discovery in each agent was not independently verified. Restart your agent if needed or point it to `SKILL.md` inside the project folder above. Keep the checkout and target for removal.
 
 ### Updating and removing
 
 An existing skill directory is preserved. To upgrade, back up your edits and move the previous skill folder outside the skills directory before installing again. Earlier manual copies lack the install record. For a managed installation, preview and then apply removal from the same checkout and project.
 
 ```sh
-node "$kit/cli.mjs" uninstall --target codex --dir "$PWD"
-node "$kit/cli.mjs" uninstall --target codex --dir "$PWD" --apply
+node "$kit/cli.mjs" uninstall --target "$target" --dir "$PWD"
+node "$kit/cli.mjs" uninstall --target "$target" --dir "$PWD" --apply
 ```
 
 Removal refuses modified or unmanaged folders. Your project files and session history remain in place.
@@ -50,7 +67,7 @@ Removal refuses modified or unmanaged folders. Your project files and session hi
 
 ### Project sessions
 
-Run from a project with no previous session to try the installed CLI.
+Run from a project with no previous session. This example uses Codex. For another agent, substitute its project folder from the table.
 
 ```sh
 CLI="$PWD/.agents/skills/considered/scripts/cli.mjs"
